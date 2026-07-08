@@ -11,3 +11,7 @@
 /Backend/src/TaskManager.Domain/obj
 /Backend/src/TaskManager.Infrastructure/bin/Debug/net8.0
 /Backend/src/TaskManager.Infrastructure/obj
+/Backend/src/TaskManager.Api/bin/Debug/net10.0
+/Backend/src/TaskManager.Application/bin/Debug/net10.0
+/Backend/src/TaskManager.Domain/bin/Debug/net10.0
+/Backend/src/TaskManager.Infrastructure/bin/Debug/net10.0
